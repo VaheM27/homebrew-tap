@@ -1,6 +1,6 @@
 cask "kadr" do
-  version "0.2.1"
-  sha256 "f640f3527bd7dd0f525795e297754dc3d0e82b7275b34a0821670ea578c6d514"
+  version "0.2.2"
+  sha256 "71d42971aa7844aabd5eb432e9d09712ccd40cecad65285683debfcc61e6e5b6"
 
   url "https://github.com/VaheM27/kadr-app/releases/download/v#{version}/Kadr-#{version}.dmg"
   name "Kadr"
