@@ -2,8 +2,7 @@ cask "kadr" do
   version "0.2.0"
   sha256 "2cac41e1dec0e2b58666d02985ced5535248b9422ebfcd63377b7d2c6c5250e0"
 
-  url "https://github.com/VaheM27/kadr-app/releases/download/v#{version}/Kadr-#{version}.dmg",
-      verified: "github.com/VaheM27/kadr-app/"
+  url "https://github.com/VaheM27/kadr-app/releases/download/v#{version}/Kadr-#{version}.dmg"
   name "Kadr"
   desc "Menu-bar screen recorder"
   homepage "https://vahem27.github.io/kadr-app/"
